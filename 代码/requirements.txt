@@ -1,0 +1,17 @@
+# 运行本 Notebook 需要的基础库
+# 安装：pip install -r 代码/requirements.txt
+pandas==2.2.3
+openpyxl>=3.1
+
+# 情感分析：CPU 版 PyTorch 即可运行
+# 如需安装 CPU 版 torch，可先执行：
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0
+transformers>=4.30
+
+# Mia 中文情感三分类模型的推理库
+decider-ai>=1.10
+
+# 用于运行 Notebook（非必需，但新环境推荐）
+jupyter
+ipykernel

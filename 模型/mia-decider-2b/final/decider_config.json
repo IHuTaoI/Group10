@@ -1,0 +1,22 @@
+{
+ "temperature": 0.9989189216657526,
+ "temperature_by_type": {
+  "choice": 0.9989189216657526,
+  "noul": 1.624,
+  "score": 1.124
+ },
+ "neutralize_none": false,
+ "version": "2b-v11-mia",
+ "base": "Qwen/Qwen3.5-2B-Base -> Mapika/decider-2b v11 (decider-ai, Apache-2.0) -> continued on Mia data",
+ "layout": "plain",
+ "max_options": 255,
+ "max_state_tokens": 32768,
+ "schema_first": true,
+ "schema_first_trained": true,
+ "isolated_levels": true,
+ "release_date": "2026-09-24",
+ "requires": "decider-ai>=1.4.0 for temperature_by_type; older versions serve every answer at temperature",
+ "parent": "decider-2b v11 (Mapika/decider-2b)",
+ "stage": "decider-2b v11 + one full fine-tune epoch (decider.train, lr 8e-6, warmup 50, 466 steps of 32,768 tokens) over 89,544 rows: Mia's 76,112 relabeled Chinese sentiment rows as one Choice, plus 13,432 replay rows of decider's teacher_data (non-held-out domains)",
+ "calibrated_on": "Mia calibration.jsonl (4926 rows, sha256 301f999e1aac)"
+}
